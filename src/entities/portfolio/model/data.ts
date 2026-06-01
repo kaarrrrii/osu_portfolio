@@ -1,0 +1,40 @@
+﻿import type { PortfolioTab } from "./types";
+
+export const profileTabLabels: Record<PortfolioTab, string> = {
+  ogu: "Сведения об обучении в ОГУ (1)",
+  education: "Сведения об образовании (2)",
+  achievements: "Достижения (3)",
+};
+
+export const alphabetLetters = [
+  "А",
+  "Б",
+  "В",
+  "Г",
+  "Д",
+  "Е",
+  "Ё",
+  "Ж",
+  "З",
+  "И",
+  "Й",
+  "К",
+  "Л",
+  "М",
+  "Н",
+  "О",
+  "П",
+  "Р",
+  "С",
+  "Т",
+  "У",
+  "Ф",
+  "Х",
+  "Ц",
+  "Ч",
+  "Ш",
+  "Щ",
+  "Э",
+  "Ю",
+  "Я",
+];
